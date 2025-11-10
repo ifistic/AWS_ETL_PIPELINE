@@ -1,0 +1,45 @@
+aws-cdk-lib==2.215.0
+constructs>=10.0.0,<11.0.0
+# Core data processing
+# --------------------
+# Core Data Libraries
+# --------------------
+pandas>=2.0.0
+numpy>=1.25.0
+pyarrow>=14.0.0
+
+# --------------------
+# Databases & Connectors
+# --------------------
+# PostgreSQL (on-prem)
+psycopg2-binary>=2.9.9
+SQLAlchemy>=1.4,<2.0   # Keep <2.0 for sqlalchemy-redshift compatibility
+
+# Redshift
+redshift-connector>=2.0.917
+sqlalchemy-redshift>=0.8.14
+
+# Snowflake
+snowflake-connector-python>=3.10.0
+snowflake-sqlalchemy>=1.5.3
+
+# --------------------
+# AWS SDKs and Integrations
+# --------------------
+boto3>=1.34.0           # Core AWS SDK (covers Lambda, Step Functions, S3, Glue, etc.)
+botocore>=1.34.0
+fsspec==2024.6.1
+s3fs==2024.6.1
+awswrangler>=3.8.0      # AWS Data Wrangler (S3, Glue, Redshift, Athena integration)
+
+# --------------------
+# Databricks Integration
+# --------------------
+databricks-sql-connector>=3.0.0
+pyspark>=3.5.0
+
+# --------------------
+# Utilities
+# --------------------
+requests>=2.31.0
+python-dotenv>=1.0.0
